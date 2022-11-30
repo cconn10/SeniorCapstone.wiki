@@ -92,4 +92,18 @@
 
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Budget">Budget</a>
 
+<details>
+<summary>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update">Fall Progress Update</a>
+</summary>
+<ul>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#colin---d3-tutorials">Colin - D3 Tutorials</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#noah---learning-3d">Noah - Learning 3D</a>
+</li>
+</ul>
+</details>
+
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Appendix</a>
