@@ -63,29 +63,33 @@
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Slideshow">Slideshow</a>
 
 <details>
-	<summary>
-		<a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays">Self Assessment Essays</a>
-	</summary>
-	<ul>
-		<li>
-			<a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays#colin-conn">Colin</a>
-		</li>
-		<li>
-			<a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays#noah-shremshock">Noah</a>
-		</li>
-	</ul>
+<summary>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays">Self Assessment Essays</a>
+</summary>
+<ul>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays#colin-conn">Colin</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays#noah-shremshock">Noah</a>
+</li>
+</ul>
 </details>
 
 <details>
-	<summary>
-		<a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies">Professional Biographies</a>
-	</summary>
-	<ul>
-		<li>
-			<a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#colin-conn---conncfmailucedu">Colin</a>
-		</li>
-		<li>
-			<a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#noah-shremshock---shremsntmailucedu">Noah</a>
-		</li>
-	</ul>
+<summary>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies">Professional Biographies</a>
+</summary>
+<ul>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#colin-conn---conncfmailucedu">Colin</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#noah-shremshock---shremsntmailucedu">Noah</a>
+</li>
+</ul>
 </details>
+
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Budget">Budget</a>
+
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Appendix</a>
