@@ -1,35 +1,54 @@
 ## Colin Conn - conncf@mail.uc.edu
 
-**Tech Elevator - Quality Assurance Intern**
+### Tech Elevator - Quality Assurance Intern
 *May 2019 - Aug 2019*
-Skills: Java, HTML, CSS, Javascript
+* Java
+* HTML
+* CSS
+* Javascript
 
-**University of Cincinnati Office of Research - IT Intern**
+### University of Cincinnati Office of Research - IT Co-op
 *Aug 2019 - Aug 2021*
-Skills: HTML, CSS, Javascript, Typescript, Angular, Vuejs, Power BI, Tableau, Powerapps
+* HTML
+* CSS
+* Javascript
+* Typescript
+* Angular
+* Vue.js
+* Power BI
+* Tableau
+* Powerapps
 
-**KLH Engineers - Software Co-op**
-*Aug 2021 - Present*
-Skills: C#, Blazor, Revit
+### KLH Engineers - Software Co-op
+*Aug 2021 - Present* 
+* C#
+* Blazor
+* Revit
 
 ## Noah Shremshock - shremsnt@mail.uc.edu
 
-**Ariel Corporation - R&D Internship**
+### Ariel Corporation - R&D Internship
 *Jun - Aug 2018*
-Skills: Python Scripting, Soldering
+* Python Scripting
+* Soldering
 
-**GE Aviation - Protege Research Internship**
+### GE Aviation - Protege Research Internship
 *May - Aug 2019*
-Skills: Excel Data Analytics, Solder Joint Life Modeling
+* Excel Data Analytics
+* Solder Joint Life Modeling
 
-**GE Aviation Systems - Embedded Software Co-op**
-*Jan - May 2020*
-Skills: Jenkins Build Automation, Linux Bash, C
+### GE Aviation Systems - Embedded Software Co-op
+*Jan - May 2020, May - Aug 2021*
+* Jenkins Build Automation
+* Linux Bash
+* C
+* VB .NET
+* Object-Oriented Python
+* Regex
 
-**GE Aviation Systems - Embedded Software Co-op**
-*May - Aug 2021*
-Skills: VB .NET, Object-Oriented Python, Regex
-
-**GE Aviation Systems - Test Hardware & Automation Co-op**
+### GE Aviation Systems - Test Hardware & Automation Co-op
 *Jan - Aug 2022*
-Skills: NI LabView, NI TestStand, KiCAD PCB Design, Autodesk Inventor
+* NI LabView
+* NI TestStand
+* KiCAD PCB Design
+* Autodesk Inventor
