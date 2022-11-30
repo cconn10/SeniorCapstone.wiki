@@ -1,7 +1,61 @@
-[Home](https://github.com/cconn10/SeniorCapstone/wiki/Appendix)
-* [Project Abstract](https://github.com/cconn10/SeniorCapstone/wiki#project-abstract)
+<details>
+<summary>
+ <a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Home</a>
+</summary>
+<ul>
+<li>
+ <a href="https://github.com/cconn10/SeniorCapstone/wiki#project-abstract">Project Abstract</a>
+</li>
+</ul>
+</details>
 
+<details>
+<summary>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Project-Description">Project Description</a>
+</summary>
+<ul>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Project-Description#project-purpose">Project Purpose</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Project-Description#goal-statement">Goal Statement</a>
+</li>
+</ul>
+</details>
 
-[Project Description](https://github.com/cconn10/SeniorCapstone/wiki/Project-Description)
-* [Project Purpose](https://github.com/cconn10/SeniorCapstone/wiki/Project-Description#project-purpose)
-* [Goal Statement](https://github.com/cconn10/SeniorCapstone/wiki/Project-Description#goal-statement)
+<details>
+<summary>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Stories-and-Design-Diagrams">User Stories and Design Diagrams</a>
+</summary>
+<ul>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Stories-and-Design-Diagrams#user-stories">User Stories</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Stories-and-Design-Diagrams#level-0-diagram">Level 0 Diagram</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Stories-and-Design-Diagrams#level-1-diagram">Level 1 Diagram</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Stories-and-Design-Diagrams#level-2-diagram">Level 2 Diagram</a>
+</li>
+</ul>
+</details>
+
+<details>
+<summary>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Project-Tasks">Project Tasks and Timeline</a>
+</summary>
+<ul>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Project-Tasks#task-list">Task List</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Project-Tasks#effort-matrix">Effort Matrix</a>
+</li>
+<li>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Project-Tasks#timeline">Project Timeline</a>
+</li>
+</ul>
+</details>
