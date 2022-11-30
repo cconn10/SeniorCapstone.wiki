@@ -1,5 +1,3 @@
-# Professional Biography
-
 ## Colin Conn - conncf@mail.uc.edu
 
 ### Co-op Work Experience
