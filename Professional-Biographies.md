@@ -1,6 +1,5 @@
 ## Colin Conn - conncf@mail.uc.edu
 
-### Co-op Work Experience
 **Tech Elevator - Quality Assurance Intern**
 *May 2019 - Aug 2019*
 Skills: Java, HTML, CSS, Javascript
@@ -14,8 +13,6 @@ Skills: HTML, CSS, Javascript, Typescript, Angular, Vuejs, Power BI, Tableau, Po
 Skills: C#, Blazor, Revit
 
 ## Noah Shremshock - shremsnt@mail.uc.edu
-
-### Work Experience
 
 **Ariel Corporation - R&D Internship**
 *Jun - Aug 2018*
