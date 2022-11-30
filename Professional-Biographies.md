@@ -2,8 +2,6 @@
 
 ## Colin Conn - conncf@mail.uc.edu
 
-***
-
 ### Co-op Work Experience
 **Tech Elevator - Quality Assurance Intern**
 *May 2019 - Aug 2019*
