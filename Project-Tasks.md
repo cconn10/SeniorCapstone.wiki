@@ -16,7 +16,7 @@
 14. Expand functionality based on feedback. - Both
 
 ## Effort Matrix
-
+![Effort Matrix](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/Effort%20Matrix.png)
 
 ## Timeline
 ![Project Timeline](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/Timeline.png)
