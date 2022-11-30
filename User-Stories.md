@@ -1,5 +1,3 @@
-## User Stories
-
 #### 1. As a player, I would like to see how my positioning in-game affects how effectively I am playing.
 #### 2. As a player, I would like to see how my positioning compares to that of the opposing team's players.
 #### 3. As a coach, I would like to see how my team's performance is linked to their positioning on the map.
