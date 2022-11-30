@@ -1,0 +1,1 @@
+We have no planned expenses as we will be using open source tools to create our project.
