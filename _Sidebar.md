@@ -1,3 +1,4 @@
+## Table of Contents
 <details>
  <summary>
   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Home</a>
