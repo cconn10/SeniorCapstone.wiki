@@ -25,3 +25,9 @@ After our survey stage I put my focus on learning new JS libraries that can be u
 
 ## Noah - Learning 3D
 Since our initial project planning and survey stage I have been focused on the 3D aspects of our project. I started by learning and using the [Overtools](https://github.com/overtools/OWLib) datamining tool for Overwatch to extract models of each map from the game itself. I then followed a beginner Blender tutorial series (["Blender Beginner Donut Tutorial"](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD)) to learn how to use Blender to work with and modify the extracted map files. My next step is to learn the basics of WebGL, likely in conjunction with Unity and its export to WebGL features, to get one of the maps rendered and usable in a simple web app.
+
+#### A render of the donut I created by following the Blender tutorial series
+![A rendering of a 3D donut model](https://github.com/cconn10/SeniorCapstone/blob/main/Images/Donut%20Example.png)
+
+#### The Overwatch map Ilios opened to edit with Blender
+![The Overwatch map Ilios datamined from the game and opened in Blender](https://github.com/cconn10/SeniorCapstone/blob/main/Images/Illios%20Model%20Example.jpg)
