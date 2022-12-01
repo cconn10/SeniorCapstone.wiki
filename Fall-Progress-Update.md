@@ -1,4 +1,13 @@
 ## Surveying Overwatch Players
+Our first order of business was to create and distribute a survey to collegiate Overwatch players to determine what information that they would find useful from our app. While we did not get as many responses as we would have hoped, we got responses from several students from UC as well as from Wichita State University and Canisius College. We hope to continue collecting data from this survey and to find useful patterns from the responses. Ideally when we receive enough responses we will be able to create word clouds to find patterns in the answers to the surveys.
+
+### Current Survey Results
+#### Some of the Survey Results for How Useful Some Sample Statistics Would Be
+![Survey Result 1](https://github.com/cconn10/SeniorCapstone/blob/main/Images/SurveyResults/Healing.PNG)
+![Survey Result 2](https://github.com/cconn10/SeniorCapstone/blob/main/Images/SurveyResults/MostDamage.PNG)
+![Survey Result 3](https://github.com/cconn10/SeniorCapstone/blob/main/Images/SurveyResults/PokeDamage.PNG)
+![Survey Result 4](https://github.com/cconn10/SeniorCapstone/blob/main/Images/SurveyResults/SupportsDying.PNG)
+
 
 ## Colin - D3 Tutorials
 After our survey stage I put my focus on learning new JS libraries that can be used for visualizations, namely D3. Because D3 effectively uses SVG to create visualizations, there is a ton of flexibility in its uses. I followed a tutorial for D3 as suggested by Prof. Aurisano, creating sample visualizations with the library. In the past week we decided that our initial visualizations would be better off using VegaLite, a library with less customizability but a much smaller learning curve. My next steps will be to follow a tutorial for VegaLite and begin to sketch a layout for our website.
