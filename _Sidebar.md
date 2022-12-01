@@ -1,7 +1,7 @@
 ## Table of Contents
 <details>
  <summary>
-  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Home</a>
+  <a href="https://github.com/cconn10/SeniorCapstone/wiki">Home</a>
  </summary>
  <ul>
   <li>
