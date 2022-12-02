@@ -14,13 +14,13 @@ After our survey stage I put my focus on learning new JS libraries that can be u
 
 ### D3 Charts
 #### A Bubble Plot of European Cities, with Cities over 1M Population Labeled
-![A bubble plot of European cities, with cities over 1M population labeled](https://github.com/cconn10/SeniorCapstone/blob/main/Images/CityChart.PNG)
+![A bubble plot of European cities, with cities over 1M population labeled](https://github.com/cconn10/SeniorCapstone/blob/main/Images/ChartScreenshots/CityChart.PNG)
 #### A bar chart of fictional earnings statistics
-![A bar chart of fictional earnings statistics](https://github.com/cconn10/SeniorCapstone/blob/main/Images/BarChart.PNG)
+![A bar chart of fictional earnings statistics](https://github.com/cconn10/SeniorCapstone/blob/main/Images/ChartScreenshots/BarChart.PNG)
 #### A Scatter Plot of Hiking Trails in Vancouver Plotted by Distance, Time to Complete and Difficulty
-![A scatter plot of hiking trails in Vancouver plotted by distance, time to complete and difficulty](https://github.com/cconn10/SeniorCapstone/blob/main/Images/ScatterPlot.PNG)
+![A scatter plot of hiking trails in Vancouver plotted by distance, time to complete and difficulty](https://github.com/cconn10/SeniorCapstone/blob/main/Images/ChartScreenshots/ScatterPlot.PNG)
 #### A Line Chart Showing the S&P Index Growth Between 2016 and 2020
-![A line chart showing the S&P index growth between 2016 and 2020](https://github.com/cconn10/SeniorCapstone/blob/main/Images/LineChart.PNG)
+![A line chart showing the S&P index growth between 2016 and 2020](https://github.com/cconn10/SeniorCapstone/blob/main/Images/ChartScreenshots/LineChart.PNG)
 
 
 ## Noah - Learning 3D
