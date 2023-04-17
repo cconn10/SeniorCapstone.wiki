@@ -26,6 +26,20 @@
 
 <details>
  <summary>
+  <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ">User Manual & FAQ</a>
+ </summary>
+ <ul>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ">User Manual</a>
+  </li>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ">FAQ</a>
+  </li>
+ </ul>
+</details>
+
+<details>
+ <summary>
   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Stories-and-Design-Diagrams">User Stories and Design Diagrams</a>
  </summary>
  <ul>
