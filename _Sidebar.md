@@ -79,14 +79,27 @@
 
 <details>
  <summary>
-  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays">Self Assessment Essays</a>
+  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Initial-Self-Assessment-Essays">Initial Self Assessment Essays</a>
  </summary>
  <ul>
   <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays#colin-conn">Colin</a>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Initial-Self-Assessment-Essays#colin-conn">Colin</a>
   </li>
   <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Self-Assessment-Essays#noah-shremshock">Noah</a>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Initial-Self-Assessment-Essays#noah-shremshock">Noah</a>
+  </li>
+ </ul>
+</details>
+<details>
+ <summary>
+  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Final-Self-Assessment-Essays">Final Self Assessment Essays</a>
+ </summary>
+ <ul>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Final-Self-Assessment-Essays#colin-conn">Colin</a>
+  </li>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Final-Self-Assessment-Essays#noah-shremshock">Noah</a>
   </li>
  </ul>
 </details>
