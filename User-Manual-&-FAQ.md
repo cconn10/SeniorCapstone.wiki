@@ -2,7 +2,7 @@
 
 ### Single Value Statistics
 
-![Single Value Statistics](./UserDocsImages/SVS.PNG)
+![Single Value Statistics](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/SVS.PNG)
 
 The most basic visualization that SNACE offers is the Single Value Statitics. These are values that only change based on the selected player.
 
