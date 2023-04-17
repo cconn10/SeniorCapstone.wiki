@@ -77,6 +77,8 @@
 
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Slideshow">Fall Presentation</a>
 
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Spring-Final-Presentation">Spring Presentation</a>
+
 <details>
  <summary>
   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Initial-Self-Assessment-Essays">Initial Self Assessment Essays</a>
