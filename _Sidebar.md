@@ -141,4 +141,6 @@
 
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Budget">Budget</a>
 
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Summary-of-Hours">Summary of Hours</a>
+
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Appendix</a>
