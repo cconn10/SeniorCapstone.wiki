@@ -10,50 +10,50 @@ The most basic visualization that SNACE offers is the Single Value Statitics. Th
 
 SNACE includes 3 customizable line charts for the user to view cumulative statistics for a player throughout the duration of the match. Each line chart has a corresponding statistic selection.
 
-![Line Charts](./UserDocsImages/LineCharts.PNG)
-![Statistic Selection](./UserDocsImages/SelectionBoxes.PNG)
+![Line Charts](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/LineCharts.PNG)
+![Statistic Selection](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/SelectionBoxes.PNG)
 
 #### Hovering
 
 The user can hover over the line charts to see their exact value at each timestamp.
 
-![Line Chart Hovering](./UserDocsImages/LineHover.gif)
+![Line Chart Hovering](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/LineHover.gif)
 
 #### Set Marker
 
 Additionally, the user can set one marker that they can use to compare calues as they hover the line charts.
 
-![Line Chart Markers](./UserDocsImages/Markers.gif)
+![Line Chart Markers](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/Markers.gif)
 
 ### Timeline
 
 There is also a timeline to provide extra utility to the line charts. The timeline includes symbols for final blows (crosshair) and deaths (skull). The timeline also includes line markers for the start (thicker line) and the end (thinner line) of each life
 
-![Timeline](./UserDocsImages/Timeline.PNG)
+![Timeline](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/Timeline.PNG)
 
 #### Brushing
 
 The timeline can be brushed through to limit the time span that is shown on each line chart.
 
-![Timeline](./UserDocsImages/TimelineBrush.gif)
+![Timeline](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/TimelineBrush.gif)
 
 ### Map
 
 The map visualization shows a player's movements throughout each of their lives in the match.
 
-![Map](./UserDocsImages/Map.PNG)
+![Map](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/Map.PNG)
 
 #### Clicking Through Lives
 
 Using the arrow buttons, the user can click through each life to view them individually. Above the map, the duration of the currently displayed life is shown.
 
-![Clicking Through Lives](./UserDocsImages/MapClick.gif)
+![Clicking Through Lives](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/MapClick.gif)
 
 #### Connection with Line Charts
 
 Hovering over any timestamp in the line charts also updates the map. For the timestamp that is being hovered, the postitions of each player in the match are shown on the map view.
 
-![Map Hover](./UserDocsImages/MapHover.gif)
+![Map Hover](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/UserDocsImages/MapHover.gif)
 
 ## FAQ
 
