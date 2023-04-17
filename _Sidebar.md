@@ -30,10 +30,10 @@
  </summary>
  <ul>
   <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ">User Manual</a>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ#user-guide">User Guide</a>
   </li>
   <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ">FAQ</a>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ#faq">FAQ</a>
   </li>
  </ul>
 </details>
