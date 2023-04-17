@@ -40,6 +40,20 @@
 
 <details>
  <summary>
+  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies">Professional Biographies</a>
+ </summary>
+ <ul>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#colin-conn---conncfmailucedu">Colin</a>
+  </li>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#noah-shremshock---shremsntmailucedu">Noah</a>
+  </li>
+ </ul>
+</details>
+
+<details>
+ <summary>
   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Stories-and-Design-Diagrams">User Stories and Design Diagrams</a>
  </summary>
  <ul>
@@ -75,6 +89,23 @@
  </ul>
 </details>
 
+<details>
+ <summary>
+  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update">Fall Progress Update</a>
+ </summary>
+ <ul>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#surveying-overwatch-players">Surveys</a>
+  </li>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#colin---d3-tutorials">D3 Tutorials</a>
+  </li>
+  <li>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#noah---learning-3d">Learning 3D</a>
+  </li>
+ </ul>
+</details>
+
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Slideshow">Fall Presentation</a>
 
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Spring-Final-Presentation">Spring Presentation</a>
@@ -106,37 +137,6 @@
  </ul>
 </details>
 
-<details>
- <summary>
-  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies">Professional Biographies</a>
- </summary>
- <ul>
-  <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#colin-conn---conncfmailucedu">Colin</a>
-  </li>
-  <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Professional-Biographies#noah-shremshock---shremsntmailucedu">Noah</a>
-  </li>
- </ul>
-</details>
-
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Budget">Budget</a>
-
-<details>
- <summary>
-  <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update">Fall Progress Update</a>
- </summary>
- <ul>
-  <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#surveying-overwatch-players">Surveys</a>
-  </li>
-  <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#colin---d3-tutorials">D3 Tutorials</a>
-  </li>
-  <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/Fall-Progress-Update#noah---learning-3d">Learning 3D</a>
-  </li>
- </ul>
-</details>
 
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Appendix</a>
