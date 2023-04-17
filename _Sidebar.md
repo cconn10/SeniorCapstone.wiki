@@ -75,7 +75,7 @@
  </ul>
 </details>
 
-<a href="https://github.com/cconn10/SeniorCapstone/wiki/Slideshow">Slideshow</a>
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Slideshow">Fall Presentation</a>
 
 <details>
  <summary>
