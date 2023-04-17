@@ -1,1 +1,1 @@
-We have no planned expenses as we will be using open source tools to create our project.
+This project has had no expenses as only open source tools have been used to create it.
