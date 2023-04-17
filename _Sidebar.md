@@ -33,7 +33,7 @@
    <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ#user-guide">User Guide</a>
   </li>
   <li>
-   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ#faq">FAQ</a>
+   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ#faq">Frequently Asked Questions</a>
   </li>
  </ul>
 </details>
