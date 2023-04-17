@@ -24,6 +24,8 @@
  </ul>
 </details>
 
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Poster">Poster</a>
+
 <details>
  <summary>
   <a href="https://github.com/cconn10/SeniorCapstone/wiki/User-Manual-&-FAQ">User Manual & FAQ</a>
@@ -136,8 +138,6 @@
   </li>
  </ul>
 </details>
-
-<a href="https://github.com/cconn10/SeniorCapstone/wiki/Poster">Poster</a>
 
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Budget">Budget</a>
 
