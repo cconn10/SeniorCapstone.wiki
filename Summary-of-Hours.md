@@ -53,8 +53,12 @@
 
 ### 10 hours - Completing Assignments
 * Completed required assignments for CS 5001 Class
-
-### 20 hours - Online Tutorials
+### 15 hours - Online Tutorials, Research
+* FreeCodeCamp responsive web design course
+* Blender beginner tutorial video series
+### 5 hours - Overwatch Datamining
+* Extraction of map assets using open source DataTool
+* Cleaning of extracted map models in Blender
 
 ### Fall Total: 40 hours
 
