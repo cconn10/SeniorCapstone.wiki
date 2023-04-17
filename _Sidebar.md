@@ -137,6 +137,8 @@
  </ul>
 </details>
 
+<a href="https://github.com/cconn10/SeniorCapstone/wiki/Poster">Poster</a>
+
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Budget">Budget</a>
 
 <a href="https://github.com/cconn10/SeniorCapstone/wiki/Appendix">Appendix</a>
