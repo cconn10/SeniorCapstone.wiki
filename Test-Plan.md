@@ -1,1 +1,1 @@
-TODO
+[Link to pdf](https://github.com/cconn10/SeniorCapstone/blob/main/Assignments/Test%20Plan.pdf)
